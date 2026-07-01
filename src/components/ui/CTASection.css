@@ -1,0 +1,78 @@
+.cta {
+  padding-block: var(--space-2xl);
+  color: var(--color-white);
+  position: relative;
+  overflow: hidden;
+}
+
+.cta--scarlet {
+  background: var(--gradient-scarlet);
+}
+
+.cta--dark {
+  background: var(--gradient-dark);
+}
+
+.cta::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(255, 255, 255, 0.05) 0,
+    rgba(255, 255, 255, 0.05) 2px,
+    transparent 2px,
+    transparent 22px
+  );
+  pointer-events: none;
+}
+
+.cta__inner {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-lg);
+  flex-wrap: wrap;
+}
+
+.cta__copy {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  max-width: 640px;
+}
+
+.cta__title {
+  color: var(--color-white);
+  font-size: var(--fs-2xl);
+}
+
+.cta__subtitle {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: var(--fs-md);
+  line-height: 1.7;
+}
+
+.cta__actions {
+  display: flex;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+}
+
+@media (max-width: 640px) {
+  .cta__inner {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .cta__actions {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .cta__actions .btn {
+    flex: 1 1 auto;
+  }
+}

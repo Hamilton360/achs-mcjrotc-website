@@ -1,0 +1,89 @@
+/* ==========================================================================
+   ACHS MCJROTC — Design Tokens
+   Marine Corps inspired palette: scarlet, gold, black, white.
+   All colors meet WCAG AA contrast when paired as documented inline.
+   ========================================================================== */
+:root {
+  /* ---- Brand colors ---- */
+  --color-scarlet-900: #5c0f1c;
+  --color-scarlet-800: #7a1526;
+  --color-scarlet-700: #8f1a2d;
+  --color-scarlet: #9b1b30;   /* primary scarlet */
+  --color-scarlet-600: #b02339;
+  --color-scarlet-500: #c8324a;
+  --color-scarlet-100: #f7dde1;
+
+  --color-gold-900: #6e5527;
+  --color-gold-700: #9a7a37;
+  --color-gold: #c5a059;      /* primary gold */
+  --color-gold-500: #d4b06e;
+  --color-gold-300: #e7cf9c;
+  --color-gold-100: #f8f0dd;
+
+  --color-black: #0a0a0b;
+  --color-charcoal: #17181a;
+  --color-charcoal-700: #232427;
+  --color-slate: #4a4d52;
+  --color-gray-600: #6b6e73;
+  --color-gray-400: #9a9da3;
+  --color-gray-200: #d9dbde;
+  --color-gray-100: #eef0f2;
+  --color-off-white: #f7f7f5;
+  --color-white: #ffffff;
+
+  /* ---- Semantic aliases ---- */
+  --color-bg: var(--color-white);
+  --color-bg-alt: var(--color-off-white);
+  --color-bg-dark: var(--color-black);
+  --color-text: #18181a;
+  --color-text-muted: var(--color-slate);
+  --color-text-inverse: var(--color-white);
+  --color-border: var(--color-gray-200);
+  --color-accent: var(--color-gold);
+  --color-primary: var(--color-scarlet);
+  --color-success: #2f7a4d;
+  --color-warning: #a86a15;
+
+  /* ---- Typography ---- */
+  --font-heading: 'Oswald', 'Arial Narrow', Arial, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-md: 1.125rem;
+  --fs-lg: 1.375rem;
+  --fs-xl: 1.75rem;
+  --fs-2xl: 2.25rem;
+  --fs-3xl: 3rem;
+  --fs-4xl: 3.75rem;
+
+  /* ---- Spacing scale ---- */
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1.25rem;
+  --space-lg: 2rem;
+  --space-xl: 3.25rem;
+  --space-2xl: 5rem;
+
+  /* ---- Layout ---- */
+  --container-width: 1220px;
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-lg: 18px;
+  --nav-height: 76px;
+
+  /* ---- Effects ---- */
+  --shadow-sm: 0 2px 8px rgba(10, 10, 11, 0.08);
+  --shadow-md: 0 8px 24px rgba(10, 10, 11, 0.12);
+  --shadow-lg: 0 16px 48px rgba(10, 10, 11, 0.18);
+  --shadow-gold: 0 8px 24px rgba(197, 160, 89, 0.25);
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 450ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* ---- Gradients ---- */
+  --gradient-scarlet: linear-gradient(135deg, var(--color-scarlet-800) 0%, var(--color-scarlet) 55%, var(--color-scarlet-600) 100%);
+  --gradient-dark: linear-gradient(160deg, var(--color-black) 0%, var(--color-charcoal-700) 100%);
+  --gradient-gold: linear-gradient(135deg, var(--color-gold-700) 0%, var(--color-gold) 50%, var(--color-gold-500) 100%);
+}

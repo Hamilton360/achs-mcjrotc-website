@@ -1,0 +1,11 @@
+/* Google Fonts: Oswald (headings, military stencil feel) + Inter (body copy) */
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+
+@import './styles/variables.css';
+@import './styles/global.css';
+
+#root {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}

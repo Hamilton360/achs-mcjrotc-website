@@ -1,0 +1,131 @@
+.community-info {
+  display: flex;
+  justify-content: center;
+}
+
+.community-info__copy {
+  max-width: 760px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.community-info__copy p {
+  color: var(--color-text-muted);
+  line-height: 1.8;
+}
+
+.community-info__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  margin-top: var(--space-xs);
+}
+
+.community-info__list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  line-height: 1.6;
+}
+
+.community-info__list svg {
+  width: 1.2rem;
+  height: 1.2rem;
+  color: var(--color-scarlet);
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+}
+
+/* ---- Volunteer opportunity cards ---- */
+.volunteer-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.volunteer-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.volunteer-card__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-sm);
+}
+
+.volunteer-card__header h3 {
+  font-size: var(--fs-lg);
+}
+
+.volunteer-card__spots {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  flex-shrink: 0;
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  padding: 0.3rem 0.6rem;
+  border-radius: 999px;
+  background: var(--color-gold-100);
+  color: var(--color-gold-900);
+  white-space: nowrap;
+}
+
+.volunteer-card__spots svg {
+  width: 0.9rem;
+  height: 0.9rem;
+}
+
+.volunteer-card__description {
+  color: var(--color-text-muted);
+  line-height: 1.6;
+  font-size: var(--fs-sm);
+}
+
+.volunteer-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm) var(--space-md);
+  font-size: var(--fs-xs);
+  color: var(--color-slate);
+  font-weight: 500;
+}
+
+.volunteer-card__meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.volunteer-card__meta svg {
+  width: 0.9rem;
+  height: 0.9rem;
+  color: var(--color-scarlet);
+}
+
+.volunteer-card__confirmation {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--color-success);
+  font-weight: 600;
+  font-size: var(--fs-sm);
+  background: #e3f3ea;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-sm);
+}
+
+.volunteer-card__confirmation svg {
+  width: 1.1rem;
+  height: 1.1rem;
+  flex-shrink: 0;
+}

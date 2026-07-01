@@ -1,0 +1,58 @@
+// Central registry of every lucide-react icon referenced by *name* (i.e. from
+// data files or dynamic props) rather than imported directly. Using named
+// imports here — instead of `import * as Icons from 'lucide-react'` at each
+// call site — keeps the icon library tree-shakeable to only what's actually
+// used across the site.
+import {
+  Anchor,
+  Award,
+  BarChart3,
+  BookOpen,
+  Briefcase,
+  CalendarCheck,
+  CalendarClock,
+  CalendarDays,
+  Clock,
+  Compass,
+  Dumbbell,
+  Flame,
+  GraduationCap,
+  Handshake,
+  HeartHandshake,
+  Image,
+  LayoutDashboard,
+  Megaphone,
+  Shirt,
+  ShieldCheck,
+  ShieldQuestion,
+  Star,
+  Trophy,
+  Users,
+} from 'lucide-react';
+
+export const iconMap = {
+  Anchor,
+  Award,
+  BarChart3,
+  BookOpen,
+  Briefcase,
+  CalendarCheck,
+  CalendarClock,
+  CalendarDays,
+  Clock,
+  Compass,
+  Dumbbell,
+  Flame,
+  GraduationCap,
+  Handshake,
+  HeartHandshake,
+  Image,
+  LayoutDashboard,
+  Megaphone,
+  Shirt,
+  ShieldCheck,
+  ShieldQuestion,
+  Star,
+  Trophy,
+  Users,
+};
